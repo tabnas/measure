@@ -238,11 +238,11 @@ figure carries no share of process startup and depends on no symbol name
 the tool has to find.
 
 The first parse is in both runs because an engine can leave work until
-it is first asked to parse. At the pinned revision the Rust engine
-builds its parser on the first call, and under callgrind its first parse
-of `adder/terms-512` costs some eighty thousand instructions more than
-its second (the note at the end of the section has the figures and the
-command). Without a parse in the baseline that one-time work sits
+it is first asked to parse. The Rust engine builds its parser on the
+first call. At the revision the note at the end of the section measured,
+its first parse of `adder/terms-512` under callgrind cost some eighty
+thousand instructions more than its second (the note has the figures
+and the command). Without a parse in the baseline that one-time work sits
 inside the per-parse figure at one part in twenty, about 0.05%. That is
 under the mode's own repeatability, and it is still startup work in a
 figure described as carrying none, so the runner takes the parse and the
@@ -470,28 +470,29 @@ the published artifacts differ:
   `package-lock.json`.
 - Go pins `github.com/tabnas/parser/go` by version in `go.mod` and `go.sum`,
   resolved from the repository's `go/vX.Y.Z` tags.
-- Rust pins the `tabnas` crate by **git revision** in
-  `ports/rust/Cargo.toml` and `ports/rust/Cargo.lock`. The engine crate has
-  been on crates.io, as `tabnas-parser`, and tagged `rs/v*` only since 0.12.6.
-  The release pinned here, 0.12.2, is not on crates.io and has no `rs/` tag, so
-  a revision is the only exact pin available. The revision is what the run is
-  reproducible against; the version the runner reports is the crate's in-tree
-  version, which can be ahead of the last TypeScript and Go release.
+- Rust pins `tabnas-parser`, whose library is `tabnas`, by version in
+  `ports/rust/Cargo.toml` and `ports/rust/Cargo.lock`, resolved from
+  crates.io. The manifest's requirement is `=X.Y.Z`, which admits that one
+  release and no other. Until 0.12.22 the Rust port pinned a **git revision**
+  instead, because what it measured until then was not on crates.io; the
+  engine crate has been there, and tagged `rs/v*`, only since 0.12.6. A run
+  with a revision pin reports the crate's in-tree version, which can be ahead
+  of the last TypeScript and Go release.
 
 A row that compares ports is therefore a comparison of the recorded parser
-versions, and the revision in the lockfile is what settles any question the
-version string leaves open.
+versions. For a run with a revision pin, the revision in the lockfile is
+what settles any question the version string leaves open.
 
 **Every run carries those files, under `definitions/manifests/<port>/`.** A
-run names its parsers by the version each port reports, and the Rust port is
-pinned by revision, so every revision on a branch reports the same in-tree
-version: the twenty distinct revisions behind this repository's Rust series,
-measured across forty runs, all call themselves 0.9.7. Without the manifests
-the only link from a run to the revision it measured is the run's
-`repositoryCommit`, and a branch that is rebased or squashed takes that commit
-away while the run stays. One run here was reported as already naming an
-object no longer in the history it was reviewed against. The snapshot makes a
-run answer the question by itself.
+run names its parsers by the version each port reports, and until 0.12.22 the
+Rust port was pinned by revision, so every revision on a branch reported the
+same in-tree version: the twenty distinct revisions behind this repository's
+Rust series, measured across forty runs, all call themselves 0.9.7. Without
+the manifests the only link from a run to the revision it measured is the
+run's `repositoryCommit`, and a branch that is rebased or squashed takes that
+commit away while the run stays. One run here was reported as already naming
+an object no longer in the history it was reviewed against. The snapshot makes
+a run answer the question by itself.
 
 Runs recorded before the snapshot was added do not carry it. For those, the
 revision is still recoverable while the commit survives, by reading the

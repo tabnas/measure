@@ -94,7 +94,7 @@ universal ranking.
 | `schemas/` | JSON Schema contracts for benchmark manifests, raw port results, and matrix reports. |
 | `ports/typescript/` | TypeScript/Node runner using `@tabnas/parser`. |
 | `ports/go/` | Go runner using `github.com/tabnas/parser/go`. |
-| `ports/rust/` | Rust runner using the `tabnas` crate, pinned by git revision. |
+| `ports/rust/` | Rust runner using the `tabnas` library of the `tabnas-parser` crate, pinned to an exact crates.io release. |
 | `scripts/run-all.mjs` | Builds/runs every port and owns run-directory creation. With `--deterministic`, also counts a fixed case set under callgrind. |
 | `scripts/lib/deterministic.mjs` | The counted mode: valgrind detection, the callgrind totals parser, the two-run measurement, the environment the counted process is given, the checks on what the runners report, on the profiles and on the ports against each other, and the read-back the aggregator uses. |
 | `scripts/aggregate.mjs` | Validates cross-port identity and derives statistics/matrices. |
@@ -117,12 +117,15 @@ universal ranking.
 7. Generated `results/latest/`, `results/index.json`, and
    `site/data/catalog.json` must agree with the immutable run catalog.
 8. Pin runtime dependencies exactly. A parser upgrade is its own measured
-   change and must produce a new run. The engine crate has been on crates.io
-   (as `tabnas-parser`), with `rs/` tags, only since 0.12.6. The release
-   pinned here, 0.12.2, predates both, so its Rust pin is a git revision in
-   `ports/rust/Cargo.toml` and `ports/rust/Cargo.lock`; the version the
-   runner reports is the crate's in-tree version and can be ahead of the last
-   TypeScript and Go release.
+   change and must produce a new run. Each port pins the parser release from
+   its own registry: `@tabnas/parser` from npm, `github.com/tabnas/parser/go`
+   from the Go module proxy, and `tabnas-parser`, whose library is `tabnas`,
+   from crates.io as `version = "=X.Y.Z"`. Before 0.12.22 the Rust pin was a
+   git revision, because the engine crate reached crates.io only at 0.12.6,
+   after everything measured until then. A run recorded with such a pin
+   reports the crate's in-tree version, which can be ahead of the TypeScript
+   and Go release. Its manifest snapshot names the revision it measured; a
+   run from before the snapshot names it only through its `repositoryCommit`.
 9. Rebuild history by scanning immutable run directories. Never maintain a
    second hand-authored list of results.
 10. Trend lines must identify host and environment discontinuities. Do not
