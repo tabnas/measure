@@ -16,13 +16,20 @@
       "maxIterations": 1048576
     }
   },
+  "deterministic": {
+    "iterations": 20,
+    "cases": [
+      "adder/terms-512",
+      "palindrome/chars-1024"
+    ]
+  },
   "ports": [
     {
       "id": "typescript",
       "label": "TypeScript / Node.js",
       "parser": {
         "module": "@tabnas/parser",
-        "version": "0.9.7"
+        "version": "0.12.22"
       },
       "manifests": [
         "package.json",
@@ -39,28 +46,35 @@
       "label": "Go",
       "parser": {
         "module": "github.com/tabnas/parser/go",
-        "version": "0.9.7"
+        "version": "0.12.22"
       },
       "manifests": [
         "go.mod",
         "go.sum"
       ],
       "command": ".build/measure-go",
-      "arguments": []
+      "arguments": [],
+      "deterministic": {
+        "environment": {
+          "GOMAXPROCS": "1",
+          "GOGC": "off"
+        }
+      }
     },
     {
       "id": "rust",
       "label": "Rust",
       "parser": {
-        "module": "tabnas",
-        "version": "0.9.7"
+        "module": "tabnas-parser",
+        "version": "0.12.22"
       },
       "manifests": [
         "ports/rust/Cargo.toml",
         "ports/rust/Cargo.lock"
       ],
       "command": ".build/measure-rust",
-      "arguments": []
+      "arguments": [],
+      "deterministic": {}
     }
   ]
 }

@@ -24,9 +24,9 @@ The suite currently defines:
   `L = { wwᴿ | w ∈ {a,b}* }`. A state-aware midpoint condition lets the
   deterministic rule machine recognize it without automatic branch search.
 
-Both are run against TypeScript/Node.js, Go, and Rust using Tabnas `0.12.2`.
-That release was cut before the engine crate reached crates.io at 0.12.6, so
-the Rust port pins its parser revision rather than a registry version; see
+Both are run against TypeScript/Node.js, Go, and Rust using Tabnas `0.12.22`.
+That release is pinned exactly in every port, each from its own registry:
+npm, the Go module proxy, and crates.io; see
 [`docs/methodology.md`](docs/methodology.md).
 
 ## Quick start

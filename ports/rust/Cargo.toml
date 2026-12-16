@@ -11,15 +11,13 @@ publish = false
 name = "measure-rust"
 path = "src/main.rs"
 
-# The engine has been on crates.io (as tabnas-parser), with `rs/` tags,
-# only since 0.12.6. The release pinned here, 0.12.2, has neither, so the
-# exact revision is the only pin available.
-#
-# The revision is the `ts/v0.12.2` and `go/v0.12.2` release commit, so
-# the three ports run the same engine release and the matrix compares
-# like with like. The crate's in-tree version there is 0.12.2 too.
+# The engine is published on crates.io as `tabnas-parser`, and its
+# library is named `tabnas`, which is the name the runner imports. The
+# `=` holds it to exactly the release the TypeScript and Go ports pin,
+# so the three ports run one engine release and the matrix compares
+# like with like.
 [dependencies]
-tabnas = { git = "https://github.com/tabnas/parser", rev = "16dbc26c1e1cde506142300b18acb98db9a6374c" }
+tabnas = { package = "tabnas-parser", version = "=0.12.22" }
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.151"
 sha2 = "0.11.0"

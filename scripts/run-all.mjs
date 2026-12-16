@@ -163,11 +163,12 @@ async function snapshotDefinitions(runDirectory, config, manifests) {
 
   // Invariant 11 says a run carries the manifests used to produce it, and
   // these were the ones it did not. A run named its parsers only by the
-  // version each port reports, and the Rust port pins a revision, so every
-  // revision on a branch reports the same in-tree version: twenty-three
-  // pinned revisions all calling themselves 0.9.7. That left the measured
-  // git revision recoverable only through the run's `repositoryCommit`,
-  // and a branch that is rebased or squashed takes that commit with it.
+  // version each port reports, and the Rust port pinned a revision until
+  // the move to 0.12.22, so every revision on a branch reported the same
+  // in-tree version: twenty-three pinned revisions all calling themselves
+  // 0.9.7. That left the measured git revision recoverable only through
+  // the run's `repositoryCommit`, and a branch that is rebased or squashed
+  // takes that commit with it.
   // Codex caught a run in this repository already naming an object no
   // longer in its own history.
   //

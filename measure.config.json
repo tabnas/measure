@@ -29,7 +29,7 @@
       "label": "TypeScript / Node.js",
       "parser": {
         "module": "@tabnas/parser",
-        "version": "0.12.2"
+        "version": "0.12.22"
       },
       "manifests": [
         "package.json",
@@ -46,7 +46,7 @@
       "label": "Go",
       "parser": {
         "module": "github.com/tabnas/parser/go",
-        "version": "0.12.2"
+        "version": "0.12.22"
       },
       "manifests": [
         "go.mod",
@@ -65,8 +65,8 @@
       "id": "rust",
       "label": "Rust",
       "parser": {
-        "module": "tabnas",
-        "version": "0.12.2"
+        "module": "tabnas-parser",
+        "version": "0.12.22"
       },
       "manifests": [
         "ports/rust/Cargo.toml",

@@ -98,7 +98,7 @@ pub fn run(arguments: &Arguments) -> Result<PortResult, String> {
 /// cost. Everything before the loop (reading the config, building the
 /// parser, generating the input, and the one parse) is in both runs and
 /// cancels. The parse before the loop is what makes that true of the
-/// engine's first-use work: at the pinned revision `Tabnas::parse` builds
+/// engine's first-use work: at the pinned release `Tabnas::parse` builds
 /// its parser on the first call, and without a parse in the baseline that
 /// cost would sit in the per-parse figure at one part in `iterations`.
 pub fn run_deterministic(

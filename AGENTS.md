@@ -55,6 +55,30 @@ script or loop you write, and anything sent to the background.
 
 A quick command that finishes within 30 seconds needs nothing extra.
 
+## Core principle: every port depends on published releases
+
+**Every port depends only on published releases of its dependencies.**
+This is the maintainer's instruction: "for all ports, ts,go,rs, each
+repo MUST use public published versions of deps". It covers TypeScript,
+Go and Rust alike, and every manifest this repository commits:
+
+- **A committed manifest names a published version**: an npm range that
+  the npm registry resolves, a Go module version on the module proxy, a
+  crates.io version. Never a `file:`, `link:` or `portal:` specifier or
+  a bare path, a `replace` that leaves this repository, a committed
+  `go.work`, or a Cargo `path` that leaves this repository. A path inside
+  this repository, to a harness or a benchmark of its own, names no
+  other repository and stays.
+- **CI resolves what a consumer resolves.** Every workflow builds and
+  tests this repository against the registries, at the versions its
+  manifests and lockfiles name. None clones, links or builds another
+  repository in place of a dependency.
+- **A change in another repository arrives by its release.** It is
+  published there first, and this repository's manifest then moves to
+  that release, its latest, as the first core principle has it. A
+  sibling checkout linked for local work is never committed, and a test
+  passed against one says nothing of what a consumer installs.
+
 ## Purpose
 
 `measure` is the Tabnas fleet's evidence repository. It records reproducible
@@ -70,7 +94,7 @@ universal ranking.
 | `schemas/` | JSON Schema contracts for benchmark manifests, raw port results, and matrix reports. |
 | `ports/typescript/` | TypeScript/Node runner using `@tabnas/parser`. |
 | `ports/go/` | Go runner using `github.com/tabnas/parser/go`. |
-| `ports/rust/` | Rust runner using the `tabnas` crate, pinned by git revision. |
+| `ports/rust/` | Rust runner using the `tabnas` library of the `tabnas-parser` crate, pinned to an exact crates.io release. |
 | `scripts/run-all.mjs` | Builds/runs every port and owns run-directory creation. With `--deterministic`, also counts a fixed case set under callgrind. |
 | `scripts/lib/deterministic.mjs` | The counted mode: valgrind detection, the callgrind totals parser, the two-run measurement, the environment the counted process is given, the checks on what the runners report, on the profiles and on the ports against each other, and the read-back the aggregator uses. |
 | `scripts/aggregate.mjs` | Validates cross-port identity and derives statistics/matrices. |
@@ -93,12 +117,15 @@ universal ranking.
 7. Generated `results/latest/`, `results/index.json`, and
    `site/data/catalog.json` must agree with the immutable run catalog.
 8. Pin runtime dependencies exactly. A parser upgrade is its own measured
-   change and must produce a new run. The engine crate has been on crates.io
-   (as `tabnas-parser`), with `rs/` tags, only since 0.12.6. The release
-   pinned here, 0.12.2, predates both, so its Rust pin is a git revision in
-   `ports/rust/Cargo.toml` and `ports/rust/Cargo.lock`; the version the
-   runner reports is the crate's in-tree version and can be ahead of the last
-   TypeScript and Go release.
+   change and must produce a new run. Each port pins the parser release from
+   its own registry: `@tabnas/parser` from npm, `github.com/tabnas/parser/go`
+   from the Go module proxy, and `tabnas-parser`, whose library is `tabnas`,
+   from crates.io as `version = "=X.Y.Z"`. Before 0.12.22 the Rust pin was a
+   git revision, because the engine crate reached crates.io only at 0.12.6,
+   after everything measured until then. A run recorded with such a pin
+   reports the crate's in-tree version, which can be ahead of the TypeScript
+   and Go release. Its manifest snapshot names the revision it measured; a
+   run from before the snapshot names it only through its `repositoryCommit`.
 9. Rebuild history by scanning immutable run directories. Never maintain a
    second hand-authored list of results.
 10. Trend lines must identify host and environment discontinuities. Do not

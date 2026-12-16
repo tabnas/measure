@@ -22,10 +22,10 @@
 // is what one parse costs. Both runs read the config, build the parser,
 // generate the input and take one parse before the counted loop, so all
 // of that cancels. The parse before the loop is there because an engine
-// can leave work until it is first asked to parse: the Rust engine at
-// the pinned revision builds its parser on the first call, some 84k
-// instructions on top of a 7.8M-instruction parse when it was measured
-// (the methodology note has the figures and the command), and a
+// can leave work until it is first asked to parse: the Rust engine
+// builds its parser on the first call, some 84k instructions on top of a
+// 7.8M-instruction parse at the revision it was measured on (the
+// methodology note has the figures and the command), and a
 // baseline without a parse would leave that in the measured run at one
 // part in N. So the per-parse figure is a steady-state parse: no share
 // of process startup, no first-use work, and no symbol name the tool
