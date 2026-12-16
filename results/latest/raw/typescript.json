@@ -2,11 +2,11 @@
   "$schema": "https://tabnas.github.io/measure/schemas/port-result.schema.json",
   "schemaVersion": 3,
   "run": {
-    "id": "20260915T232152873Z-063cd3b35d2f-suite-0.2.0-7a1d7bb6",
-    "generatedAt": "2026-09-15T23:21:52.873Z",
+    "id": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+    "generatedAt": "2026-12-16T19:17:07.987Z",
     "profile": "full",
     "suiteVersion": "0.2.0",
-    "repositoryCommit": "7a1d7bb6ac8315db0f2d0f492d17a212b5c8ebd4",
+    "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
     "repositoryDirty": false
   },
   "port": {
@@ -14,20 +14,20 @@
     "label": "TypeScript / Node.js",
     "language": "TypeScript",
     "runtime": "Node.js",
-    "runtimeVersion": "v22.22.2",
+    "runtimeVersion": "v24.22.3",
     "parserModule": "@tabnas/parser",
-    "parserVersion": "0.9.7"
+    "parserVersion": "0.12.22"
   },
   "environment": {
-    "fingerprint": "2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
-    "hostFingerprint": "063cd3b35d2f",
+    "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+    "hostFingerprint": "e7154bf3d84f",
     "os": "linux",
-    "osName": "Ubuntu 24.04.4 LTS",
-    "kernelVersion": "6.18.44-fc-v33",
+    "osName": "Ubuntu 24.04.5 LTS",
+    "kernelVersion": "6.18.44-fc-v2641",
     "arch": "amd64",
-    "cpu": "Intel(R) Xeon(R) Processor @ 2.80GHz",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
     "logicalCpus": 4,
-    "memoryBytes": 16877793280
+    "memoryBytes": 16868511744
   },
   "methodology": {
     "scope": "parse-only-steady-state-sequential",
@@ -198,43 +198,43 @@
         "codeUnits": 15,
         "sha256": "93510957d0c117e488d63e3abdce2abc73faa01fe090b0ef129ec6c4be068184"
       },
-      "iterationsPerSample": 16384,
+      "iterationsPerSample": 8192,
       "samples": [
         {
-          "elapsedNs": 199294244
+          "elapsedNs": 200807259
         },
         {
-          "elapsedNs": 183793527
+          "elapsedNs": 98347188
         },
         {
-          "elapsedNs": 179843822
+          "elapsedNs": 100554974
         },
         {
-          "elapsedNs": 172813944
+          "elapsedNs": 97203351
         },
         {
-          "elapsedNs": 173648733
+          "elapsedNs": 97823392
         },
         {
-          "elapsedNs": 176601031
+          "elapsedNs": 91095666
         },
         {
-          "elapsedNs": 181765684
+          "elapsedNs": 93154213
         },
         {
-          "elapsedNs": 178487006
+          "elapsedNs": 95720697
         },
         {
-          "elapsedNs": 174937584
+          "elapsedNs": 94789336
         },
         {
-          "elapsedNs": 175690172
+          "elapsedNs": 91639490
         },
         {
-          "elapsedNs": 181511457
+          "elapsedNs": 91750813
         }
       ],
-      "checksum": 1441792
+      "checksum": 720896
     },
     {
       "benchmarkId": "adder",
@@ -248,37 +248,37 @@
       "iterationsPerSample": 2048,
       "samples": [
         {
-          "elapsedNs": 166311181
+          "elapsedNs": 200630740
         },
         {
-          "elapsedNs": 143684025
+          "elapsedNs": 172133032
         },
         {
-          "elapsedNs": 143673345
+          "elapsedNs": 206276527
         },
         {
-          "elapsedNs": 143279664
+          "elapsedNs": 308644224
         },
         {
-          "elapsedNs": 162672851
+          "elapsedNs": 267923425
         },
         {
-          "elapsedNs": 142073909
+          "elapsedNs": 283936229
         },
         {
-          "elapsedNs": 141938672
+          "elapsedNs": 287778142
         },
         {
-          "elapsedNs": 142993073
+          "elapsedNs": 275259880
         },
         {
-          "elapsedNs": 154738330
+          "elapsedNs": 282200700
         },
         {
-          "elapsedNs": 145632088
+          "elapsedNs": 245413786
         },
         {
-          "elapsedNs": 144634559
+          "elapsedNs": 192284266
         }
       ],
       "checksum": 1441792
@@ -292,43 +292,43 @@
         "codeUnits": 1023,
         "sha256": "c6973089da125bc7162b53db8e8e6fa05cd62ce89ff873f197625ab4c08bf194"
       },
-      "iterationsPerSample": 256,
+      "iterationsPerSample": 128,
       "samples": [
         {
-          "elapsedNs": 168227650
+          "elapsedNs": 186298113
         },
         {
-          "elapsedNs": 147890584
+          "elapsedNs": 111841411
         },
         {
-          "elapsedNs": 157024603
+          "elapsedNs": 146775664
         },
         {
-          "elapsedNs": 153091090
+          "elapsedNs": 155050241
         },
         {
-          "elapsedNs": 147578534
+          "elapsedNs": 144975829
         },
         {
-          "elapsedNs": 146158636
+          "elapsedNs": 150353338
         },
         {
-          "elapsedNs": 148259021
+          "elapsedNs": 149562519
         },
         {
-          "elapsedNs": 149462619
+          "elapsedNs": 143592910
         },
         {
-          "elapsedNs": 146066647
+          "elapsedNs": 143878660
         },
         {
-          "elapsedNs": 146981125
+          "elapsedNs": 118477748
         },
         {
-          "elapsedNs": 174662770
+          "elapsedNs": 112200262
         }
       ],
-      "checksum": 1441792
+      "checksum": 720896
     },
     {
       "benchmarkId": "adder",
@@ -342,37 +342,37 @@
       "iterationsPerSample": 128,
       "samples": [
         {
-          "elapsedNs": 173095540
+          "elapsedNs": 250723504
         },
         {
-          "elapsedNs": 148267027
+          "elapsedNs": 195926358
         },
         {
-          "elapsedNs": 147324571
+          "elapsedNs": 182178005
         },
         {
-          "elapsedNs": 145336109
+          "elapsedNs": 167924899
         },
         {
-          "elapsedNs": 147508002
+          "elapsedNs": 195698138
         },
         {
-          "elapsedNs": 145303361
+          "elapsedNs": 180259143
         },
         {
-          "elapsedNs": 150282935
+          "elapsedNs": 198727685
         },
         {
-          "elapsedNs": 148512223
+          "elapsedNs": 262775661
         },
         {
-          "elapsedNs": 148784946
+          "elapsedNs": 248965236
         },
         {
-          "elapsedNs": 151577832
+          "elapsedNs": 242982145
         },
         {
-          "elapsedNs": 146132663
+          "elapsedNs": 213734968
         }
       ],
       "checksum": 1441792
@@ -389,37 +389,37 @@
       "iterationsPerSample": 64,
       "samples": [
         {
-          "elapsedNs": 180238798
+          "elapsedNs": 311269612
         },
         {
-          "elapsedNs": 154499080
+          "elapsedNs": 271748356
         },
         {
-          "elapsedNs": 156914664
+          "elapsedNs": 270425476
         },
         {
-          "elapsedNs": 153667146
+          "elapsedNs": 183134086
         },
         {
-          "elapsedNs": 151537310
+          "elapsedNs": 214964423
         },
         {
-          "elapsedNs": 154675800
+          "elapsedNs": 201519612
         },
         {
-          "elapsedNs": 155479330
+          "elapsedNs": 245769626
         },
         {
-          "elapsedNs": 155992141
+          "elapsedNs": 176597529
         },
         {
-          "elapsedNs": 154365127
+          "elapsedNs": 164960835
         },
         {
-          "elapsedNs": 168809206
+          "elapsedNs": 163502316
         },
         {
-          "elapsedNs": 159820599
+          "elapsedNs": 175180406
         }
       ],
       "checksum": 1441792
@@ -436,37 +436,37 @@
       "iterationsPerSample": 32,
       "samples": [
         {
-          "elapsedNs": 174725065
+          "elapsedNs": 182723429
         },
         {
-          "elapsedNs": 158979322
+          "elapsedNs": 154393844
         },
         {
-          "elapsedNs": 159015410
+          "elapsedNs": 157314371
         },
         {
-          "elapsedNs": 164548471
+          "elapsedNs": 154377830
         },
         {
-          "elapsedNs": 160783144
+          "elapsedNs": 153149415
         },
         {
-          "elapsedNs": 157014567
+          "elapsedNs": 155421634
         },
         {
-          "elapsedNs": 159802935
+          "elapsedNs": 152972293
         },
         {
-          "elapsedNs": 157937995
+          "elapsedNs": 153784986
         },
         {
-          "elapsedNs": 159639496
+          "elapsedNs": 158783441
         },
         {
-          "elapsedNs": 162014979
+          "elapsedNs": 156717823
         },
         {
-          "elapsedNs": 159332495
+          "elapsedNs": 153958676
         }
       ],
       "checksum": 1441792
@@ -483,37 +483,37 @@
       "iterationsPerSample": 16,
       "samples": [
         {
-          "elapsedNs": 214018321
+          "elapsedNs": 195933795
         },
         {
-          "elapsedNs": 200108999
+          "elapsedNs": 162340960
         },
         {
-          "elapsedNs": 201783817
+          "elapsedNs": 164728889
         },
         {
-          "elapsedNs": 200058781
+          "elapsedNs": 164538730
         },
         {
-          "elapsedNs": 199258537
+          "elapsedNs": 162352048
         },
         {
-          "elapsedNs": 200724732
+          "elapsedNs": 163944580
         },
         {
-          "elapsedNs": 204396789
+          "elapsedNs": 159602885
         },
         {
-          "elapsedNs": 201689196
+          "elapsedNs": 164693825
         },
         {
-          "elapsedNs": 201689061
+          "elapsedNs": 158130712
         },
         {
-          "elapsedNs": 199883881
+          "elapsedNs": 163179664
         },
         {
-          "elapsedNs": 199109966
+          "elapsedNs": 163063142
         }
       ],
       "checksum": 1441792
@@ -530,37 +530,37 @@
       "iterationsPerSample": 4,
       "samples": [
         {
-          "elapsedNs": 154837293
+          "elapsedNs": 127857465
         },
         {
-          "elapsedNs": 140972772
+          "elapsedNs": 81709321
         },
         {
-          "elapsedNs": 142176529
+          "elapsedNs": 89707105
         },
         {
-          "elapsedNs": 158111880
+          "elapsedNs": 81888673
         },
         {
-          "elapsedNs": 149879807
+          "elapsedNs": 88573723
         },
         {
-          "elapsedNs": 147281706
+          "elapsedNs": 78212070
         },
         {
-          "elapsedNs": 153444560
+          "elapsedNs": 84864113
         },
         {
-          "elapsedNs": 157193754
+          "elapsedNs": 89428288
         },
         {
-          "elapsedNs": 142972748
+          "elapsedNs": 139472516
         },
         {
-          "elapsedNs": 147261552
+          "elapsedNs": 125919370
         },
         {
-          "elapsedNs": 144752951
+          "elapsedNs": 109243326
         }
       ],
       "checksum": 720896
@@ -574,43 +574,43 @@
         "codeUnits": 16,
         "sha256": "79b7d7e507283611608710c2521a2eed17b17e69cd3a234b5d221e9a50b1913d"
       },
-      "iterationsPerSample": 16384,
+      "iterationsPerSample": 8192,
       "samples": [
         {
-          "elapsedNs": 210403127
+          "elapsedNs": 140792237
         },
         {
-          "elapsedNs": 190428354
+          "elapsedNs": 141391604
         },
         {
-          "elapsedNs": 188686578
+          "elapsedNs": 167674966
         },
         {
-          "elapsedNs": 190684784
+          "elapsedNs": 114584194
         },
         {
-          "elapsedNs": 186262098
+          "elapsedNs": 107829144
         },
         {
-          "elapsedNs": 186213653
+          "elapsedNs": 109277599
         },
         {
-          "elapsedNs": 185745952
+          "elapsedNs": 119159703
         },
         {
-          "elapsedNs": 185643426
+          "elapsedNs": 110725321
         },
         {
-          "elapsedNs": 185306986
+          "elapsedNs": 119917525
         },
         {
-          "elapsedNs": 186214516
+          "elapsedNs": 154398177
         },
         {
-          "elapsedNs": 186296690
+          "elapsedNs": 167187432
         }
       ],
-      "checksum": 180224
+      "checksum": 90112
     },
     {
       "benchmarkId": "palindrome",
@@ -621,43 +621,43 @@
         "codeUnits": 128,
         "sha256": "e88e0f118691787bd28fea8cd62950ca6a566e6a326c4273096395aceafbcd63"
       },
-      "iterationsPerSample": 2048,
+      "iterationsPerSample": 1024,
       "samples": [
         {
-          "elapsedNs": 168322133
+          "elapsedNs": 174508546
         },
         {
-          "elapsedNs": 146533285
+          "elapsedNs": 124900823
         },
         {
-          "elapsedNs": 147223503
+          "elapsedNs": 126429594
         },
         {
-          "elapsedNs": 146195357
+          "elapsedNs": 133817685
         },
         {
-          "elapsedNs": 147426622
+          "elapsedNs": 129895998
         },
         {
-          "elapsedNs": 148610629
+          "elapsedNs": 126720937
         },
         {
-          "elapsedNs": 146667993
+          "elapsedNs": 107624287
         },
         {
-          "elapsedNs": 146572422
+          "elapsedNs": 123636813
         },
         {
-          "elapsedNs": 146871278
+          "elapsedNs": 120489297
         },
         {
-          "elapsedNs": 146492590
+          "elapsedNs": 131400463
         },
         {
-          "elapsedNs": 146266231
+          "elapsedNs": 109964535
         }
       ],
-      "checksum": 22528
+      "checksum": 11264
     },
     {
       "benchmarkId": "palindrome",
@@ -668,43 +668,43 @@
         "codeUnits": 1024,
         "sha256": "45bb734e62cea8b966efdec7779d7b163537adca590c2583f5b2637bbb15fec5"
       },
-      "iterationsPerSample": 256,
+      "iterationsPerSample": 128,
       "samples": [
         {
-          "elapsedNs": 170184170
+          "elapsedNs": 128444607
         },
         {
-          "elapsedNs": 154522642
+          "elapsedNs": 81612131
         },
         {
-          "elapsedNs": 155274148
+          "elapsedNs": 81481427
         },
         {
-          "elapsedNs": 157709807
+          "elapsedNs": 83205786
         },
         {
-          "elapsedNs": 152894619
+          "elapsedNs": 80718123
         },
         {
-          "elapsedNs": 157248894
+          "elapsedNs": 80342449
         },
         {
-          "elapsedNs": 156812030
+          "elapsedNs": 81530492
         },
         {
-          "elapsedNs": 154866373
+          "elapsedNs": 83490605
         },
         {
-          "elapsedNs": 155638634
+          "elapsedNs": 80723497
         },
         {
-          "elapsedNs": 156712499
+          "elapsedNs": 120814681
         },
         {
-          "elapsedNs": 156402896
+          "elapsedNs": 88060515
         }
       ],
-      "checksum": 2816
+      "checksum": 1408
     },
     {
       "benchmarkId": "palindrome",
@@ -718,37 +718,37 @@
       "iterationsPerSample": 128,
       "samples": [
         {
-          "elapsedNs": 168406415
+          "elapsedNs": 232636790
         },
         {
-          "elapsedNs": 143259635
+          "elapsedNs": 257908315
         },
         {
-          "elapsedNs": 142636362
+          "elapsedNs": 266186879
         },
         {
-          "elapsedNs": 145784397
+          "elapsedNs": 246467178
         },
         {
-          "elapsedNs": 156020152
+          "elapsedNs": 240787363
         },
         {
-          "elapsedNs": 142589610
+          "elapsedNs": 250847492
         },
         {
-          "elapsedNs": 143879943
+          "elapsedNs": 278382682
         },
         {
-          "elapsedNs": 142609547
+          "elapsedNs": 283159678
         },
         {
-          "elapsedNs": 141690603
+          "elapsedNs": 229351732
         },
         {
-          "elapsedNs": 140844973
+          "elapsedNs": 234564014
         },
         {
-          "elapsedNs": 146008820
+          "elapsedNs": 267432532
         }
       ],
       "checksum": 1408
@@ -762,43 +762,43 @@
         "codeUnits": 4096,
         "sha256": "a6e506b1c9312bc87b7d6030859b7f4e3c6cd7ccf16f8791d00ab95192623424"
       },
-      "iterationsPerSample": 64,
+      "iterationsPerSample": 32,
       "samples": [
         {
-          "elapsedNs": 170735774
+          "elapsedNs": 183741315
         },
         {
-          "elapsedNs": 148241695
+          "elapsedNs": 110112710
         },
         {
-          "elapsedNs": 149750592
+          "elapsedNs": 103695276
         },
         {
-          "elapsedNs": 148630014
+          "elapsedNs": 127733525
         },
         {
-          "elapsedNs": 147737343
+          "elapsedNs": 112583736
         },
         {
-          "elapsedNs": 146425798
+          "elapsedNs": 132112109
         },
         {
-          "elapsedNs": 146706598
+          "elapsedNs": 107439131
         },
         {
-          "elapsedNs": 156912832
+          "elapsedNs": 97017387
         },
         {
-          "elapsedNs": 146804464
+          "elapsedNs": 94013235
         },
         {
-          "elapsedNs": 149185714
+          "elapsedNs": 79515802
         },
         {
-          "elapsedNs": 147917629
+          "elapsedNs": 101898552
         }
       ],
-      "checksum": 704
+      "checksum": 352
     },
     {
       "benchmarkId": "palindrome",
@@ -809,43 +809,43 @@
         "codeUnits": 8192,
         "sha256": "a8a7fa958e95cc850d0541cc478d41107030ba8e97b6d52ab154057307b8ddc6"
       },
-      "iterationsPerSample": 32,
+      "iterationsPerSample": 16,
       "samples": [
         {
-          "elapsedNs": 183861802
+          "elapsedNs": 183547546
         },
         {
-          "elapsedNs": 153885167
+          "elapsedNs": 147299837
         },
         {
-          "elapsedNs": 155398503
+          "elapsedNs": 146310587
         },
         {
-          "elapsedNs": 153313611
+          "elapsedNs": 151693054
         },
         {
-          "elapsedNs": 154374198
+          "elapsedNs": 141982901
         },
         {
-          "elapsedNs": 152111259
+          "elapsedNs": 150303619
         },
         {
-          "elapsedNs": 147230707
+          "elapsedNs": 150567195
         },
         {
-          "elapsedNs": 151079223
+          "elapsedNs": 149552897
         },
         {
-          "elapsedNs": 151876275
+          "elapsedNs": 120620061
         },
         {
-          "elapsedNs": 154595403
+          "elapsedNs": 156996612
         },
         {
-          "elapsedNs": 156341647
+          "elapsedNs": 152266699
         }
       ],
-      "checksum": 352
+      "checksum": 176
     },
     {
       "benchmarkId": "palindrome",
@@ -856,43 +856,43 @@
         "codeUnits": 16384,
         "sha256": "afc86c13985da05d8b3e68f80852a56dd6495ba36ac8afe268233a8b96f79a5a"
       },
-      "iterationsPerSample": 16,
+      "iterationsPerSample": 8,
       "samples": [
         {
-          "elapsedNs": 199730551
+          "elapsedNs": 202074239
         },
         {
-          "elapsedNs": 173484563
+          "elapsedNs": 155556020
         },
         {
-          "elapsedNs": 175811918
+          "elapsedNs": 147792471
         },
         {
-          "elapsedNs": 177339433
+          "elapsedNs": 128979469
         },
         {
-          "elapsedNs": 176333202
+          "elapsedNs": 100362300
         },
         {
-          "elapsedNs": 178949218
+          "elapsedNs": 87005382
         },
         {
-          "elapsedNs": 173017506
+          "elapsedNs": 83067042
         },
         {
-          "elapsedNs": 175747417
+          "elapsedNs": 83814156
         },
         {
-          "elapsedNs": 176526462
+          "elapsedNs": 82456173
         },
         {
-          "elapsedNs": 174887732
+          "elapsedNs": 85224097
         },
         {
-          "elapsedNs": 190105645
+          "elapsedNs": 100160959
         }
       ],
-      "checksum": 176
+      "checksum": 88
     },
     {
       "benchmarkId": "palindrome",
@@ -903,43 +903,43 @@
         "codeUnits": 32768,
         "sha256": "ea6040375617e268aed6ca19d1b5af61ad8774118f2ddfdf2a6184b2cef2b95c"
       },
-      "iterationsPerSample": 4,
+      "iterationsPerSample": 8,
       "samples": [
         {
-          "elapsedNs": 178056916
+          "elapsedNs": 228988011
         },
         {
-          "elapsedNs": 124579181
+          "elapsedNs": 175549078
         },
         {
-          "elapsedNs": 138204984
+          "elapsedNs": 163628532
         },
         {
-          "elapsedNs": 125388434
+          "elapsedNs": 165019688
         },
         {
-          "elapsedNs": 130227704
+          "elapsedNs": 166377040
         },
         {
-          "elapsedNs": 134871854
+          "elapsedNs": 167530178
         },
         {
-          "elapsedNs": 134814104
+          "elapsedNs": 169269373
         },
         {
-          "elapsedNs": 139240707
+          "elapsedNs": 160491504
         },
         {
-          "elapsedNs": 129158262
+          "elapsedNs": 163939966
         },
         {
-          "elapsedNs": 130039729
+          "elapsedNs": 160810851
         },
         {
-          "elapsedNs": 128277688
+          "elapsedNs": 158700473
         }
       ],
-      "checksum": 44
+      "checksum": 88
     }
   ]
 }

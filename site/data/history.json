@@ -5429,6 +5429,58 @@
       ]
     },
     {
+      "id": "0.2.0/adder/terms-1024/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-1024",
+      "description": "One thousand twenty-four one-digit terms.",
+      "input": {
+        "bytes": 2047,
+        "codeUnits": 2047,
+        "sha256": "1de348e1b18d00c6ebfc74a51e1d2395a11bbbd1e55f64e539ce4daf843cb786"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 1050426.71875,
+          "p95Ns": 1093445.210938,
+          "operationsPerSecond": 951.994063,
+          "coefficientOfVariationPercent": 5.928891
+        }
+      ]
+    },
+    {
       "id": "0.2.0/adder/terms-1024/go/Go/go1.26.1/1a339841a70d/4f7afaa40f2615e34299a044dd578f7f7c925a2a0f1ff691d6a960ca482d21c2",
       "suiteVersion": "0.2.0",
       "benchmarkId": "adder",
@@ -6043,6 +6095,58 @@
           "p95Ns": 1895807.375,
           "operationsPerSecond": 531.501399,
           "coefficientOfVariationPercent": 0.498256
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-1024/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-1024",
+      "description": "One thousand twenty-four one-digit terms.",
+      "input": {
+        "bytes": 2047,
+        "codeUnits": 2047,
+        "sha256": "1de348e1b18d00c6ebfc74a51e1d2395a11bbbd1e55f64e539ce4daf843cb786"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 2934729.046875,
+          "p95Ns": 3013954.554688,
+          "operationsPerSecond": 340.74696,
+          "coefficientOfVariationPercent": 2.489691
         }
       ]
     },
@@ -6717,6 +6821,58 @@
       ]
     },
     {
+      "id": "0.2.0/adder/terms-1024/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-1024",
+      "description": "One thousand twenty-four one-digit terms.",
+      "input": {
+        "bytes": 2047,
+        "codeUnits": 2047,
+        "sha256": "1de348e1b18d00c6ebfc74a51e1d2395a11bbbd1e55f64e539ce4daf843cb786"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 1552560.039063,
+          "p95Ns": 2005856.113281,
+          "operationsPerSecond": 644.097474,
+          "coefficientOfVariationPercent": 15.549836
+        }
+      ]
+    },
+    {
       "id": "0.2.0/adder/terms-16384/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "adder",
@@ -7227,6 +7383,58 @@
           "p95Ns": 15712839.125,
           "operationsPerSecond": 66.94019,
           "coefficientOfVariationPercent": 3.750543
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-16384/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-16384",
+      "description": "Sixteen thousand three hundred eighty-four one-digit terms.",
+      "input": {
+        "bytes": 32767,
+        "codeUnits": 32767,
+        "sha256": "795f6c8dc2e336e1c23ec659521c24b6486d29665375384a47c7a2767c781ee2"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 20944964,
+          "p95Ns": 22991955.1875,
+          "operationsPerSecond": 47.744174,
+          "coefficientOfVariationPercent": 7.170607
         }
       ]
     },
@@ -7845,6 +8053,58 @@
           "p95Ns": 33605821.375,
           "operationsPerSecond": 30.392715,
           "coefficientOfVariationPercent": 1.224557
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-16384/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-16384",
+      "description": "Sixteen thousand three hundred eighty-four one-digit terms.",
+      "input": {
+        "bytes": 32767,
+        "codeUnits": 32767,
+        "sha256": "795f6c8dc2e336e1c23ec659521c24b6486d29665375384a47c7a2767c781ee2"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 56354170,
+          "p95Ns": 58101737.5,
+          "operationsPerSecond": 17.744916,
+          "coefficientOfVariationPercent": 2.549787
         }
       ]
     },
@@ -8519,6 +8779,58 @@
       ]
     },
     {
+      "id": "0.2.0/adder/terms-16384/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-16384",
+      "description": "Sixteen thousand three hundred eighty-four one-digit terms.",
+      "input": {
+        "bytes": 32767,
+        "codeUnits": 32767,
+        "sha256": "795f6c8dc2e336e1c23ec659521c24b6486d29665375384a47c7a2767c781ee2"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 22357072,
+          "p95Ns": 33416247.625,
+          "operationsPerSecond": 44.728576,
+          "coefficientOfVariationPercent": 21.98303
+        }
+      ]
+    },
+    {
       "id": "0.2.0/adder/terms-2048/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "adder",
@@ -9029,6 +9341,58 @@
           "p95Ns": 1672415.96875,
           "operationsPerSecond": 636.775737,
           "coefficientOfVariationPercent": 3.489238
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-2048/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-2048",
+      "description": "Two thousand forty-eight one-digit terms.",
+      "input": {
+        "bytes": 4095,
+        "codeUnits": 4095,
+        "sha256": "63694f1a7945adff1acabfe47857fd437a4db73f7d85825be8d6176981d148d9"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 2238824.171875,
+          "p95Ns": 2521057.734375,
+          "operationsPerSecond": 446.663035,
+          "coefficientOfVariationPercent": 12.452423
         }
       ]
     },
@@ -9647,6 +10011,58 @@
           "p95Ns": 3837254.828125,
           "operationsPerSecond": 264.151884,
           "coefficientOfVariationPercent": 0.648251
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-2048/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-2048",
+      "description": "Two thousand forty-eight one-digit terms.",
+      "input": {
+        "bytes": 4095,
+        "codeUnits": 4095,
+        "sha256": "63694f1a7945adff1acabfe47857fd437a4db73f7d85825be8d6176981d148d9"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 5949844.59375,
+          "p95Ns": 6654192.8125,
+          "operationsPerSecond": 168.071617,
+          "coefficientOfVariationPercent": 9.305681
         }
       ]
     },
@@ -10321,6 +10737,58 @@
       ]
     },
     {
+      "id": "0.2.0/adder/terms-2048/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-2048",
+      "description": "Two thousand forty-eight one-digit terms.",
+      "input": {
+        "bytes": 4095,
+        "codeUnits": 4095,
+        "sha256": "63694f1a7945adff1acabfe47857fd437a4db73f7d85825be8d6176981d148d9"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 3148743.9375,
+          "p95Ns": 4554827.875,
+          "operationsPerSecond": 317.586955,
+          "coefficientOfVariationPercent": 23.531796
+        }
+      ]
+    },
+    {
       "id": "0.2.0/adder/terms-4096/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "adder",
@@ -10831,6 +11299,58 @@
           "p95Ns": 3505913.171875,
           "operationsPerSecond": 301.706318,
           "coefficientOfVariationPercent": 3.942903
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-4096/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-4096",
+      "description": "Four thousand ninety-six one-digit terms.",
+      "input": {
+        "bytes": 8191,
+        "codeUnits": 8191,
+        "sha256": "8f007725257384c4d2bcfcc22f6c4ce2448ed1ba98b9c1c19ceb601284759cc7"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 4336680.59375,
+          "p95Ns": 4467117.59375,
+          "operationsPerSecond": 230.591112,
+          "coefficientOfVariationPercent": 9.733324
         }
       ]
     },
@@ -11449,6 +11969,58 @@
           "p95Ns": 7779726.1875,
           "operationsPerSecond": 131.047069,
           "coefficientOfVariationPercent": 0.997563
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-4096/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-4096",
+      "description": "Four thousand ninety-six one-digit terms.",
+      "input": {
+        "bytes": 8191,
+        "codeUnits": 8191,
+        "sha256": "8f007725257384c4d2bcfcc22f6c4ce2448ed1ba98b9c1c19ceb601284759cc7"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 8857137.5,
+          "p95Ns": 13473119.75,
+          "operationsPerSecond": 112.903294,
+          "coefficientOfVariationPercent": 19.925236
         }
       ]
     },
@@ -12123,6 +12695,58 @@
       ]
     },
     {
+      "id": "0.2.0/adder/terms-4096/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-4096",
+      "description": "Four thousand ninety-six one-digit terms.",
+      "input": {
+        "bytes": 8191,
+        "codeUnits": 8191,
+        "sha256": "8f007725257384c4d2bcfcc22f6c4ce2448ed1ba98b9c1c19ceb601284759cc7"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 4824807.625,
+          "p95Ns": 5336044.84375,
+          "operationsPerSecond": 207.26215,
+          "coefficientOfVariationPercent": 5.413493
+        }
+      ]
+    },
+    {
       "id": "0.2.0/adder/terms-512/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "adder",
@@ -12633,6 +13257,58 @@
           "p95Ns": 370009.40918,
           "operationsPerSecond": 2751.504123,
           "coefficientOfVariationPercent": 1.751587
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-512/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-512",
+      "description": "Five hundred twelve one-digit terms.",
+      "input": {
+        "bytes": 1023,
+        "codeUnits": 1023,
+        "sha256": "c6973089da125bc7162b53db8e8e6fa05cd62ce89ff873f197625ab4c08bf194"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 508658.253906,
+          "p95Ns": 549863.837891,
+          "operationsPerSecond": 1965.956499,
+          "coefficientOfVariationPercent": 6.441476
         }
       ]
     },
@@ -13251,6 +13927,58 @@
           "p95Ns": 953552.855469,
           "operationsPerSecond": 1063.676044,
           "coefficientOfVariationPercent": 0.716586
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-512/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-512",
+      "description": "Five hundred twelve one-digit terms.",
+      "input": {
+        "bytes": 1023,
+        "codeUnits": 1023,
+        "sha256": "c6973089da125bc7162b53db8e8e6fa05cd62ce89ff873f197625ab4c08bf194"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 1505616.945313,
+          "p95Ns": 1542747.789063,
+          "operationsPerSecond": 664.17956,
+          "coefficientOfVariationPercent": 8.94687
         }
       ]
     },
@@ -13925,6 +14653,58 @@
       ]
     },
     {
+      "id": "0.2.0/adder/terms-512/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-512",
+      "description": "Five hundred twelve one-digit terms.",
+      "input": {
+        "bytes": 1023,
+        "codeUnits": 1023,
+        "sha256": "c6973089da125bc7162b53db8e8e6fa05cd62ce89ff873f197625ab4c08bf194"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 1132623.664063,
+          "p95Ns": 1333392.007813,
+          "operationsPerSecond": 882.905798,
+          "coefficientOfVariationPercent": 15.172934
+        }
+      ]
+    },
+    {
       "id": "0.2.0/adder/terms-64/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "adder",
@@ -14435,6 +15215,58 @@
           "p95Ns": 47433.179321,
           "operationsPerSecond": 21637.384109,
           "coefficientOfVariationPercent": 1.701191
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-64/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-64",
+      "description": "Sixty-four one-digit terms.",
+      "input": {
+        "bytes": 127,
+        "codeUnits": 127,
+        "sha256": "91e79a93823fd4218f182177fb3bbdecb8e83356a0841b940accff1474901641"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 68764.711426,
+          "p95Ns": 73867.914795,
+          "operationsPerSecond": 14542.342711,
+          "coefficientOfVariationPercent": 5.201827
         }
       ]
     },
@@ -15053,6 +15885,58 @@
           "p95Ns": 115893.079102,
           "operationsPerSecond": 8709.180691,
           "coefficientOfVariationPercent": 0.486112
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-64/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-64",
+      "description": "Sixty-four one-digit terms.",
+      "input": {
+        "bytes": 127,
+        "codeUnits": 127,
+        "sha256": "91e79a93823fd4218f182177fb3bbdecb8e83356a0841b940accff1474901641"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 196074.638672,
+          "p95Ns": 201367.505859,
+          "operationsPerSecond": 5100.09865,
+          "coefficientOfVariationPercent": 3.5811
         }
       ]
     },
@@ -15727,6 +16611,58 @@
       ]
     },
     {
+      "id": "0.2.0/adder/terms-64/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-64",
+      "description": "Sixty-four one-digit terms.",
+      "input": {
+        "bytes": 127,
+        "codeUnits": 127,
+        "sha256": "91e79a93823fd4218f182177fb3bbdecb8e83356a0841b940accff1474901641"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 130821.984863,
+          "p95Ns": 145610.929199,
+          "operationsPerSecond": 7643.97514,
+          "coefficientOfVariationPercent": 18.825909
+        }
+      ]
+    },
+    {
       "id": "0.2.0/adder/terms-8/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "adder",
@@ -16237,6 +17173,58 @@
           "p95Ns": 7879.534332,
           "operationsPerSecond": 134438.245475,
           "coefficientOfVariationPercent": 2.935158
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-8/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-8",
+      "description": "Eight one-digit terms.",
+      "input": {
+        "bytes": 15,
+        "codeUnits": 15,
+        "sha256": "93510957d0c117e488d63e3abdce2abc73faa01fe090b0ef129ec6c4be068184"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 11195.872681,
+          "p95Ns": 12652.608276,
+          "operationsPerSecond": 89318.629152,
+          "coefficientOfVariationPercent": 7.807157
         }
       ]
     },
@@ -16855,6 +17843,58 @@
           "p95Ns": 16216.038391,
           "operationsPerSecond": 62411.898048,
           "coefficientOfVariationPercent": 0.581766
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-8/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-8",
+      "description": "Eight one-digit terms.",
+      "input": {
+        "bytes": 15,
+        "codeUnits": 15,
+        "sha256": "93510957d0c117e488d63e3abdce2abc73faa01fe090b0ef129ec6c4be068184"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 27320.832031,
+          "p95Ns": 28348.374878,
+          "operationsPerSecond": 36602.106365,
+          "coefficientOfVariationPercent": 2.878196
         }
       ]
     },
@@ -17529,6 +18569,58 @@
       ]
     },
     {
+      "id": "0.2.0/adder/terms-8/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-8",
+      "description": "Eight one-digit terms.",
+      "input": {
+        "bytes": 15,
+        "codeUnits": 15,
+        "sha256": "93510957d0c117e488d63e3abdce2abc73faa01fe090b0ef129ec6c4be068184"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 11684.655396,
+          "p95Ns": 18393.690979,
+          "operationsPerSecond": 85582.327091,
+          "coefficientOfVariationPercent": 30.521618
+        }
+      ]
+    },
+    {
       "id": "0.2.0/adder/terms-8192/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "adder",
@@ -18039,6 +19131,58 @@
           "p95Ns": 8077644.09375,
           "operationsPerSecond": 129.943072,
           "coefficientOfVariationPercent": 2.611309
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-8192/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-8192",
+      "description": "Eight thousand one hundred ninety-two one-digit terms.",
+      "input": {
+        "bytes": 16383,
+        "codeUnits": 16383,
+        "sha256": "a0e5c605958886ff43ffdf6db4fb6abb0713f0944111a2a1e0e1c128ca8bd204"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 9803418.5625,
+          "p95Ns": 10492972.71875,
+          "operationsPerSecond": 102.005234,
+          "coefficientOfVariationPercent": 5.569471
         }
       ]
     },
@@ -18657,6 +19801,58 @@
           "p95Ns": 16554918.375,
           "operationsPerSecond": 61.548938,
           "coefficientOfVariationPercent": 1.604813
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/adder/terms-8192/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-8192",
+      "description": "Eight thousand one hundred ninety-two one-digit terms.",
+      "input": {
+        "bytes": 16383,
+        "codeUnits": 16383,
+        "sha256": "a0e5c605958886ff43ffdf6db4fb6abb0713f0944111a2a1e0e1c128ca8bd204"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 28193942.25,
+          "p95Ns": 29308652.125,
+          "operationsPerSecond": 35.468612,
+          "coefficientOfVariationPercent": 2.315802
         }
       ]
     },
@@ -19331,6 +20527,58 @@
       ]
     },
     {
+      "id": "0.2.0/adder/terms-8192/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "adder",
+      "caseId": "terms-8192",
+      "description": "Eight thousand one hundred ninety-two one-digit terms.",
+      "input": {
+        "bytes": 16383,
+        "codeUnits": 16383,
+        "sha256": "a0e5c605958886ff43ffdf6db4fb6abb0713f0944111a2a1e0e1c128ca8bd204"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 10198729,
+          "p95Ns": 11270708.875,
+          "operationsPerSecond": 98.051434,
+          "coefficientOfVariationPercent": 6.186836
+        }
+      ]
+    },
+    {
       "id": "0.2.0/palindrome/chars-1024/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "palindrome",
@@ -19841,6 +21089,58 @@
           "p95Ns": 403999.888672,
           "operationsPerSecond": 2570.510354,
           "coefficientOfVariationPercent": 2.706996
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-1024/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-1024",
+      "description": "One thousand twenty-four-character even palindrome.",
+      "input": {
+        "bytes": 1024,
+        "codeUnits": 1024,
+        "sha256": "45bb734e62cea8b966efdec7779d7b163537adca590c2583f5b2637bbb15fec5"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 564273.078125,
+          "p95Ns": 654592.900391,
+          "operationsPerSecond": 1772.191584,
+          "coefficientOfVariationPercent": 8.497681
         }
       ]
     },
@@ -20459,6 +21759,58 @@
           "p95Ns": 1158909.277344,
           "operationsPerSecond": 864.566817,
           "coefficientOfVariationPercent": 0.18279
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-1024/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-1024",
+      "description": "One thousand twenty-four-character even palindrome.",
+      "input": {
+        "bytes": 1024,
+        "codeUnits": 1024,
+        "sha256": "45bb734e62cea8b966efdec7779d7b163537adca590c2583f5b2637bbb15fec5"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 2031280.8125,
+          "p95Ns": 2159466.1875,
+          "operationsPerSecond": 492.300224,
+          "coefficientOfVariationPercent": 13.683221
         }
       ]
     },
@@ -21133,6 +22485,58 @@
       ]
     },
     {
+      "id": "0.2.0/palindrome/chars-1024/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-1024",
+      "description": "One thousand twenty-four-character even palindrome.",
+      "input": {
+        "bytes": 1024,
+        "codeUnits": 1024,
+        "sha256": "45bb734e62cea8b966efdec7779d7b163537adca590c2583f5b2637bbb15fec5"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 637594.773438,
+          "p95Ns": 973669.09375,
+          "operationsPerSecond": 1568.394287,
+          "coefficientOfVariationPercent": 19.236576
+        }
+      ]
+    },
+    {
       "id": "0.2.0/palindrome/chars-128/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "palindrome",
@@ -21643,6 +23047,58 @@
           "p95Ns": 50647.842896,
           "operationsPerSecond": 20298.843278,
           "coefficientOfVariationPercent": 1.752281
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-128/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-128",
+      "description": "One hundred twenty-eight-character even palindrome.",
+      "input": {
+        "bytes": 128,
+        "codeUnits": 128,
+        "sha256": "e88e0f118691787bd28fea8cd62950ca6a566e6a326c4273096395aceafbcd63"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 74716.489258,
+          "p95Ns": 81053.190186,
+          "operationsPerSecond": 13383.926492,
+          "coefficientOfVariationPercent": 4.284473
         }
       ]
     },
@@ -22261,6 +23717,58 @@
           "p95Ns": 141242.500488,
           "operationsPerSecond": 7143.844106,
           "coefficientOfVariationPercent": 0.471587
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-128/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-128",
+      "description": "One hundred twenty-eight-character even palindrome.",
+      "input": {
+        "bytes": 128,
+        "codeUnits": 128,
+        "sha256": "e88e0f118691787bd28fea8cd62950ca6a566e6a326c4273096395aceafbcd63"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 236278.111328,
+          "p95Ns": 260295.179688,
+          "operationsPerSecond": 4232.300632,
+          "coefficientOfVariationPercent": 5.099068
         }
       ]
     },
@@ -22935,6 +24443,58 @@
       ]
     },
     {
+      "id": "0.2.0/palindrome/chars-128/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-128",
+      "description": "One hundred twenty-eight-character even palindrome.",
+      "input": {
+        "bytes": 128,
+        "codeUnits": 128,
+        "sha256": "e88e0f118691787bd28fea8cd62950ca6a566e6a326c4273096395aceafbcd63"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 123466.400391,
+          "p95Ns": 150549.91748,
+          "operationsPerSecond": 8099.369519,
+          "coefficientOfVariationPercent": 13.611437
+        }
+      ]
+    },
+    {
       "id": "0.2.0/palindrome/chars-16/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "palindrome",
@@ -23445,6 +25005,58 @@
           "p95Ns": 8688.991882,
           "operationsPerSecond": 122919.109788,
           "coefficientOfVariationPercent": 2.991613
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-16/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-16",
+      "description": "Sixteen-character even palindrome.",
+      "input": {
+        "bytes": 16,
+        "codeUnits": 16,
+        "sha256": "79b7d7e507283611608710c2521a2eed17b17e69cd3a234b5d221e9a50b1913d"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 14922.56189,
+          "p95Ns": 16073.820435,
+          "operationsPerSecond": 67012.622055,
+          "coefficientOfVariationPercent": 7.49946
         }
       ]
     },
@@ -24063,6 +25675,58 @@
           "p95Ns": 21319.773254,
           "operationsPerSecond": 47454.719873,
           "coefficientOfVariationPercent": 0.685752
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-16/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-16",
+      "description": "Sixteen-character even palindrome.",
+      "input": {
+        "bytes": 16,
+        "codeUnits": 16,
+        "sha256": "79b7d7e507283611608710c2521a2eed17b17e69cd3a234b5d221e9a50b1913d"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 26382.171875,
+          "p95Ns": 35107.553345,
+          "operationsPerSecond": 37904.385004,
+          "coefficientOfVariationPercent": 14.639732
         }
       ]
     },
@@ -24737,6 +26401,58 @@
       ]
     },
     {
+      "id": "0.2.0/palindrome/chars-16/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-16",
+      "description": "Sixteen-character even palindrome.",
+      "input": {
+        "bytes": 16,
+        "codeUnits": 16,
+        "sha256": "79b7d7e507283611608710c2521a2eed17b17e69cd3a234b5d221e9a50b1913d"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 14638.369751,
+          "p95Ns": 20438.378784,
+          "operationsPerSecond": 68313.618047,
+          "coefficientOfVariationPercent": 17.503744
+        }
+      ]
+    },
+    {
       "id": "0.2.0/palindrome/chars-16384/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "palindrome",
@@ -25247,6 +26963,58 @@
           "p95Ns": 8356628.1875,
           "operationsPerSecond": 123.014419,
           "coefficientOfVariationPercent": 2.062406
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-16384/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-16384",
+      "description": "Sixteen thousand three hundred eighty-four-character even palindrome.",
+      "input": {
+        "bytes": 16384,
+        "codeUnits": 16384,
+        "sha256": "afc86c13985da05d8b3e68f80852a56dd6495ba36ac8afe268233a8b96f79a5a"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 12244580.625,
+          "p95Ns": 13034466.21875,
+          "operationsPerSecond": 81.668783,
+          "coefficientOfVariationPercent": 6.989416
         }
       ]
     },
@@ -25865,6 +27633,58 @@
           "p95Ns": 22943749.375,
           "operationsPerSecond": 44.646366,
           "coefficientOfVariationPercent": 1.557625
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-16384/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-16384",
+      "description": "Sixteen thousand three hundred eighty-four-character even palindrome.",
+      "input": {
+        "bytes": 16384,
+        "codeUnits": 16384,
+        "sha256": "afc86c13985da05d8b3e68f80852a56dd6495ba36ac8afe268233a8b96f79a5a"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 28872426.25,
+          "p95Ns": 35727141.0625,
+          "operationsPerSecond": 34.635122,
+          "coefficientOfVariationPercent": 11.459153
         }
       ]
     },
@@ -26539,6 +28359,58 @@
       ]
     },
     {
+      "id": "0.2.0/palindrome/chars-16384/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-16384",
+      "description": "Sixteen thousand three hundred eighty-four-character even palindrome.",
+      "input": {
+        "bytes": 16384,
+        "codeUnits": 16384,
+        "sha256": "afc86c13985da05d8b3e68f80852a56dd6495ba36ac8afe268233a8b96f79a5a"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 12520119.875,
+          "p95Ns": 22351891.1875,
+          "operationsPerSecond": 79.87144,
+          "coefficientOfVariationPercent": 34.629717
+        }
+      ]
+    },
+    {
       "id": "0.2.0/palindrome/chars-2048/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "palindrome",
@@ -27049,6 +28921,58 @@
           "p95Ns": 822713.023438,
           "operationsPerSecond": 1248.694602,
           "coefficientOfVariationPercent": 1.951717
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-2048/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-2048",
+      "description": "Two thousand forty-eight-character even palindrome.",
+      "input": {
+        "bytes": 2048,
+        "codeUnits": 2048,
+        "sha256": "e780a6ff5de9f3a835d37484789914d05abf84a385e6d1b6422ca865e404eee8"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 1232169.40625,
+          "p95Ns": 1292134.96875,
+          "operationsPerSecond": 811.576716,
+          "coefficientOfVariationPercent": 4.539955
         }
       ]
     },
@@ -27667,6 +29591,58 @@
           "p95Ns": 2390847.984375,
           "operationsPerSecond": 421.742011,
           "coefficientOfVariationPercent": 0.734328
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-2048/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-2048",
+      "description": "Two thousand forty-eight-character even palindrome.",
+      "input": {
+        "bytes": 2048,
+        "codeUnits": 2048,
+        "sha256": "e780a6ff5de9f3a835d37484789914d05abf84a385e6d1b6422ca865e404eee8"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 3607657.78125,
+          "p95Ns": 3863769.453125,
+          "operationsPerSecond": 277.188154,
+          "coefficientOfVariationPercent": 5.18639
         }
       ]
     },
@@ -28341,6 +30317,58 @@
       ]
     },
     {
+      "id": "0.2.0/palindrome/chars-2048/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-2048",
+      "description": "Two thousand forty-eight-character even palindrome.",
+      "input": {
+        "bytes": 2048,
+        "codeUnits": 2048,
+        "sha256": "e780a6ff5de9f3a835d37484789914d05abf84a385e6d1b6422ca865e404eee8"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 1959746.03125,
+          "p95Ns": 2193524.84375,
+          "operationsPerSecond": 510.2702,
+          "coefficientOfVariationPercent": 7.348633
+        }
+      ]
+    },
+    {
       "id": "0.2.0/palindrome/chars-32768/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "palindrome",
@@ -28851,6 +30879,58 @@
           "p95Ns": 15875947.9375,
           "operationsPerSecond": 65.729276,
           "coefficientOfVariationPercent": 3.364086
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-32768/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-32768",
+      "description": "Thirty-two thousand seven hundred sixty-eight-character even palindrome.",
+      "input": {
+        "bytes": 32768,
+        "codeUnits": 32768,
+        "sha256": "ea6040375617e268aed6ca19d1b5af61ad8774118f2ddfdf2a6184b2cef2b95c"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 22532952.75,
+          "p95Ns": 23467997.125,
+          "operationsPerSecond": 44.379448,
+          "coefficientOfVariationPercent": 4.625523
         }
       ]
     },
@@ -29469,6 +31549,58 @@
           "p95Ns": 49128320.25,
           "operationsPerSecond": 21.40361,
           "coefficientOfVariationPercent": 2.885413
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-32768/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-32768",
+      "description": "Thirty-two thousand seven hundred sixty-eight-character even palindrome.",
+      "input": {
+        "bytes": 32768,
+        "codeUnits": 32768,
+        "sha256": "ea6040375617e268aed6ca19d1b5af61ad8774118f2ddfdf2a6184b2cef2b95c"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 54100272,
+          "p95Ns": 63143891.25,
+          "operationsPerSecond": 18.484195,
+          "coefficientOfVariationPercent": 8.533491
         }
       ]
     },
@@ -30143,6 +32275,58 @@
       ]
     },
     {
+      "id": "0.2.0/palindrome/chars-32768/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-32768",
+      "description": "Thirty-two thousand seven hundred sixty-eight-character even palindrome.",
+      "input": {
+        "bytes": 32768,
+        "codeUnits": 32768,
+        "sha256": "ea6040375617e268aed6ca19d1b5af61ad8774118f2ddfdf2a6184b2cef2b95c"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 20627461,
+          "p95Ns": 25283568.0625,
+          "operationsPerSecond": 48.479064,
+          "coefficientOfVariationPercent": 11.590227
+        }
+      ]
+    },
+    {
       "id": "0.2.0/palindrome/chars-4096/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "palindrome",
@@ -30653,6 +32837,58 @@
           "p95Ns": 2246943.601563,
           "operationsPerSecond": 482.5846,
           "coefficientOfVariationPercent": 3.99431
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-4096/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-4096",
+      "description": "Four thousand ninety-six-character even palindrome.",
+      "input": {
+        "bytes": 4096,
+        "codeUnits": 4096,
+        "sha256": "a6e506b1c9312bc87b7d6030859b7f4e3c6cd7ccf16f8791d00ab95192623424"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 2744974.6875,
+          "p95Ns": 2973537.929688,
+          "operationsPerSecond": 364.302084,
+          "coefficientOfVariationPercent": 5.877886
         }
       ]
     },
@@ -31271,6 +33507,58 @@
           "p95Ns": 4801542.171875,
           "operationsPerSecond": 210.771902,
           "coefficientOfVariationPercent": 0.706383
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-4096/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-4096",
+      "description": "Four thousand ninety-six-character even palindrome.",
+      "input": {
+        "bytes": 4096,
+        "codeUnits": 4096,
+        "sha256": "a6e506b1c9312bc87b7d6030859b7f4e3c6cd7ccf16f8791d00ab95192623424"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 5569580.6875,
+          "p95Ns": 5930790.03125,
+          "operationsPerSecond": 179.54673,
+          "coefficientOfVariationPercent": 3.796389
         }
       ]
     },
@@ -31945,6 +34233,58 @@
       ]
     },
     {
+      "id": "0.2.0/palindrome/chars-4096/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-4096",
+      "description": "Four thousand ninety-six-character even palindrome.",
+      "input": {
+        "bytes": 4096,
+        "codeUnits": 4096,
+        "sha256": "a6e506b1c9312bc87b7d6030859b7f4e3c6cd7ccf16f8791d00ab95192623424"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 3357472.84375,
+          "p95Ns": 4935209.75,
+          "operationsPerSecond": 297.843064,
+          "coefficientOfVariationPercent": 24.212715
+        }
+      ]
+    },
+    {
       "id": "0.2.0/palindrome/chars-8192/go/Go/go1.26.0/063cd3b35d2f/2e786edca5574fb6b21f15751f3479f2a1aba3d072d6f8017da919fd2fb0956a",
       "suiteVersion": "0.2.0",
       "benchmarkId": "palindrome",
@@ -32455,6 +34795,58 @@
           "p95Ns": 4893550.3125,
           "operationsPerSecond": 213.8171,
           "coefficientOfVariationPercent": 2.336205
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-8192/go/Go/go1.26.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-8192",
+      "description": "Eight thousand one hundred ninety-two-character even palindrome.",
+      "input": {
+        "bytes": 8192,
+        "codeUnits": 8192,
+        "sha256": "a8a7fa958e95cc850d0541cc478d41107030ba8e97b6d52ab154057307b8ddc6"
+      },
+      "portId": "go",
+      "portLabel": "Go",
+      "runtime": "Go",
+      "runtimeVersion": "go1.26.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 6091906.46875,
+          "p95Ns": 6361002.03125,
+          "operationsPerSecond": 164.152225,
+          "coefficientOfVariationPercent": 4.216029
         }
       ]
     },
@@ -33073,6 +35465,58 @@
           "p95Ns": 10270074.59375,
           "operationsPerSecond": 98.392495,
           "coefficientOfVariationPercent": 0.862922
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-8192/rust/Rust/1.97.0/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-8192",
+      "description": "Eight thousand one hundred ninety-two-character even palindrome.",
+      "input": {
+        "bytes": 8192,
+        "codeUnits": 8192,
+        "sha256": "a8a7fa958e95cc850d0541cc478d41107030ba8e97b6d52ab154057307b8ddc6"
+      },
+      "portId": "rust",
+      "portLabel": "Rust",
+      "runtime": "Rust",
+      "runtimeVersion": "1.97.0",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 13326880.0625,
+          "p95Ns": 14429863.375,
+          "operationsPerSecond": 75.036317,
+          "coefficientOfVariationPercent": 7.062808
         }
       ]
     },
@@ -33743,6 +36187,58 @@
           "p95Ns": 5656720.359375,
           "operationsPerSecond": 202.998665,
           "coefficientOfVariationPercent": 7.679368
+        }
+      ]
+    },
+    {
+      "id": "0.2.0/palindrome/chars-8192/typescript/Node.js/v24.22.3/e7154bf3d84f/ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "suiteVersion": "0.2.0",
+      "benchmarkId": "palindrome",
+      "caseId": "chars-8192",
+      "description": "Eight thousand one hundred ninety-two-character even palindrome.",
+      "input": {
+        "bytes": 8192,
+        "codeUnits": 8192,
+        "sha256": "a8a7fa958e95cc850d0541cc478d41107030ba8e97b6d52ab154057307b8ddc6"
+      },
+      "portId": "typescript",
+      "portLabel": "TypeScript / Node.js",
+      "runtime": "Node.js",
+      "runtimeVersion": "v24.22.3",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+      "environment": {
+        "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "hostFingerprint": "e7154bf3d84f",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "points": [
+        {
+          "runId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+          "generatedAt": "2026-12-16T19:17:07.987Z",
+          "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+          "parserVersion": "0.12.22",
+          "hostFingerprint": "e7154bf3d84f",
+          "medianNs": 9393976.1875,
+          "p95Ns": 10642004.9375,
+          "operationsPerSecond": 106.451196,
+          "coefficientOfVariationPercent": 9.725803
         }
       ]
     }

@@ -1,8 +1,67 @@
 {
   "$schema": "https://tabnas.github.io/measure/schemas/catalog.schema.json",
   "schemaVersion": 3,
-  "latestRunId": "20260915T232152873Z-063cd3b35d2f-suite-0.2.0-7a1d7bb6",
+  "latestRunId": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
   "runs": [
+    {
+      "id": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+      "generatedAt": "2026-12-16T19:17:07.987Z",
+      "profile": "full",
+      "suiteVersion": "0.2.0",
+      "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+      "repositoryDirty": false,
+      "matrixPath": "runs/20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c/matrix.json",
+      "reportPath": "runs/20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c/README.md",
+      "host": {
+        "fingerprint": "e7154bf3d84f",
+        "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+        "os": "linux",
+        "osName": "Ubuntu 24.04.5 LTS",
+        "kernelVersion": "6.18.44-fc-v2641",
+        "arch": "amd64",
+        "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+        "logicalCpus": 4,
+        "memoryBytes": 16868511744
+      },
+      "ports": [
+        {
+          "id": "typescript",
+          "label": "TypeScript / Node.js",
+          "parserModule": "@tabnas/parser",
+          "parserVersion": "0.12.22",
+          "runtime": "Node.js",
+          "runtimeVersion": "v24.22.3",
+          "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905"
+        },
+        {
+          "id": "go",
+          "label": "Go",
+          "parserModule": "github.com/tabnas/parser/go",
+          "parserVersion": "0.12.22",
+          "runtime": "Go",
+          "runtimeVersion": "go1.26.0",
+          "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905"
+        },
+        {
+          "id": "rust",
+          "label": "Rust",
+          "parserModule": "tabnas-parser",
+          "parserVersion": "0.12.22",
+          "runtime": "Rust",
+          "runtimeVersion": "1.97.0",
+          "environmentFingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905"
+        }
+      ],
+      "benchmarks": [
+        "adder",
+        "palindrome"
+      ],
+      "capability": {
+        "passed": 48,
+        "total": 48
+      },
+      "performanceRows": 16
+    },
     {
       "id": "20260915T232152873Z-063cd3b35d2f-suite-0.2.0-7a1d7bb6",
       "generatedAt": "2026-09-15T23:21:52.873Z",

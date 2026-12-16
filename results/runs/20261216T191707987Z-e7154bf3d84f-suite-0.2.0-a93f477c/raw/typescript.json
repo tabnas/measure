@@ -1,0 +1,945 @@
+{
+  "$schema": "https://tabnas.github.io/measure/schemas/port-result.schema.json",
+  "schemaVersion": 3,
+  "run": {
+    "id": "20261216T191707987Z-e7154bf3d84f-suite-0.2.0-a93f477c",
+    "generatedAt": "2026-12-16T19:17:07.987Z",
+    "profile": "full",
+    "suiteVersion": "0.2.0",
+    "repositoryCommit": "a93f477c3971e5464486fffaf1819723ccfa4fed",
+    "repositoryDirty": false
+  },
+  "port": {
+    "id": "typescript",
+    "label": "TypeScript / Node.js",
+    "language": "TypeScript",
+    "runtime": "Node.js",
+    "runtimeVersion": "v24.22.3",
+    "parserModule": "@tabnas/parser",
+    "parserVersion": "0.12.22"
+  },
+  "environment": {
+    "fingerprint": "ef3d6d69f1742a2d78b4fcfdac6e226848171ec0f39dc1bf512f92a168f78905",
+    "hostFingerprint": "e7154bf3d84f",
+    "os": "linux",
+    "osName": "Ubuntu 24.04.5 LTS",
+    "kernelVersion": "6.18.44-fc-v2641",
+    "arch": "amd64",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "logicalCpus": 4,
+    "memoryBytes": 16868511744
+  },
+  "methodology": {
+    "scope": "parse-only-steady-state-sequential",
+    "warmupMs": 250,
+    "sampleTargetMs": 100,
+    "samples": 11,
+    "maxIterations": 1048576
+  },
+  "capabilities": [
+    {
+      "benchmarkId": "adder",
+      "passed": 7,
+      "total": 7,
+      "cases": [
+        {
+          "caseId": "single",
+          "description": "One number is a complete expression.",
+          "acceptExpected": true,
+          "accepted": true,
+          "passed": true,
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "caseId": "chain",
+          "description": "Three terms accumulate on the parent node.",
+          "acceptExpected": true,
+          "accepted": true,
+          "passed": true,
+          "expected": 6,
+          "actual": 6
+        },
+        {
+          "caseId": "multi-digit",
+          "description": "Multi-digit number tokens retain their numeric values.",
+          "acceptExpected": true,
+          "accepted": true,
+          "passed": true,
+          "expected": 60,
+          "actual": 60
+        },
+        {
+          "caseId": "trailing-plus",
+          "description": "A plus sign must be followed by another number.",
+          "acceptExpected": false,
+          "accepted": false,
+          "passed": true,
+          "error": "[tabnas/unexpected]: unexpected character(s): "
+        },
+        {
+          "caseId": "leading-plus",
+          "description": "An expression cannot begin with plus.",
+          "acceptExpected": false,
+          "accepted": false,
+          "passed": true,
+          "error": "[tabnas/unexpected]: unexpected character(s): +"
+        },
+        {
+          "caseId": "double-plus",
+          "description": "An empty term between plus signs is rejected.",
+          "acceptExpected": false,
+          "accepted": false,
+          "passed": true,
+          "error": "[tabnas/unexpected]: unexpected character(s): +"
+        },
+        {
+          "caseId": "unknown-token",
+          "description": "Unrecognized arithmetic syntax is rejected.",
+          "acceptExpected": false,
+          "accepted": false,
+          "passed": true,
+          "error": "[tabnas/unexpected]: unexpected character(s): *2"
+        }
+      ]
+    },
+    {
+      "benchmarkId": "palindrome",
+      "passed": 9,
+      "total": 9,
+      "cases": [
+        {
+          "caseId": "empty",
+          "description": "The empty word belongs to the language.",
+          "acceptExpected": true,
+          "accepted": true,
+          "passed": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "caseId": "pair-a",
+          "description": "The smallest a palindrome is accepted.",
+          "acceptExpected": true,
+          "accepted": true,
+          "passed": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "caseId": "pair-b",
+          "description": "The smallest b palindrome is accepted.",
+          "acceptExpected": true,
+          "accepted": true,
+          "passed": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "caseId": "nested",
+          "description": "Nested unlike symbols match across the midpoint.",
+          "acceptExpected": true,
+          "accepted": true,
+          "passed": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "caseId": "length-six",
+          "description": "A three-symbol first half is mirrored.",
+          "acceptExpected": true,
+          "accepted": true,
+          "passed": true,
+          "expected": true,
+          "actual": true
+        },
+        {
+          "caseId": "odd-length",
+          "description": "No midpoint between symbols exists.",
+          "acceptExpected": false,
+          "accepted": false,
+          "passed": true,
+          "error": "[tabnas/unexpected]: unexpected character(s): a"
+        },
+        {
+          "caseId": "not-mirrored",
+          "description": "Equal-length halves that are not reverses fail.",
+          "acceptExpected": false,
+          "accepted": false,
+          "passed": true,
+          "error": "[tabnas/unexpected]: unexpected character(s): a"
+        },
+        {
+          "caseId": "wrong-close",
+          "description": "A close symbol that differs from its opener fails.",
+          "acceptExpected": false,
+          "accepted": false,
+          "passed": true,
+          "error": "[tabnas/unexpected]: unexpected character(s): b"
+        },
+        {
+          "caseId": "outside-alphabet",
+          "description": "Symbols outside the declared alphabet are rejected.",
+          "acceptExpected": false,
+          "accepted": false,
+          "passed": true,
+          "error": "[tabnas/unexpected]: unexpected character(s): c"
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "benchmarkId": "adder",
+      "caseId": "terms-8",
+      "description": "Eight one-digit terms.",
+      "input": {
+        "bytes": 15,
+        "codeUnits": 15,
+        "sha256": "93510957d0c117e488d63e3abdce2abc73faa01fe090b0ef129ec6c4be068184"
+      },
+      "iterationsPerSample": 8192,
+      "samples": [
+        {
+          "elapsedNs": 200807259
+        },
+        {
+          "elapsedNs": 98347188
+        },
+        {
+          "elapsedNs": 100554974
+        },
+        {
+          "elapsedNs": 97203351
+        },
+        {
+          "elapsedNs": 97823392
+        },
+        {
+          "elapsedNs": 91095666
+        },
+        {
+          "elapsedNs": 93154213
+        },
+        {
+          "elapsedNs": 95720697
+        },
+        {
+          "elapsedNs": 94789336
+        },
+        {
+          "elapsedNs": 91639490
+        },
+        {
+          "elapsedNs": 91750813
+        }
+      ],
+      "checksum": 720896
+    },
+    {
+      "benchmarkId": "adder",
+      "caseId": "terms-64",
+      "description": "Sixty-four one-digit terms.",
+      "input": {
+        "bytes": 127,
+        "codeUnits": 127,
+        "sha256": "91e79a93823fd4218f182177fb3bbdecb8e83356a0841b940accff1474901641"
+      },
+      "iterationsPerSample": 2048,
+      "samples": [
+        {
+          "elapsedNs": 200630740
+        },
+        {
+          "elapsedNs": 172133032
+        },
+        {
+          "elapsedNs": 206276527
+        },
+        {
+          "elapsedNs": 308644224
+        },
+        {
+          "elapsedNs": 267923425
+        },
+        {
+          "elapsedNs": 283936229
+        },
+        {
+          "elapsedNs": 287778142
+        },
+        {
+          "elapsedNs": 275259880
+        },
+        {
+          "elapsedNs": 282200700
+        },
+        {
+          "elapsedNs": 245413786
+        },
+        {
+          "elapsedNs": 192284266
+        }
+      ],
+      "checksum": 1441792
+    },
+    {
+      "benchmarkId": "adder",
+      "caseId": "terms-512",
+      "description": "Five hundred twelve one-digit terms.",
+      "input": {
+        "bytes": 1023,
+        "codeUnits": 1023,
+        "sha256": "c6973089da125bc7162b53db8e8e6fa05cd62ce89ff873f197625ab4c08bf194"
+      },
+      "iterationsPerSample": 128,
+      "samples": [
+        {
+          "elapsedNs": 186298113
+        },
+        {
+          "elapsedNs": 111841411
+        },
+        {
+          "elapsedNs": 146775664
+        },
+        {
+          "elapsedNs": 155050241
+        },
+        {
+          "elapsedNs": 144975829
+        },
+        {
+          "elapsedNs": 150353338
+        },
+        {
+          "elapsedNs": 149562519
+        },
+        {
+          "elapsedNs": 143592910
+        },
+        {
+          "elapsedNs": 143878660
+        },
+        {
+          "elapsedNs": 118477748
+        },
+        {
+          "elapsedNs": 112200262
+        }
+      ],
+      "checksum": 720896
+    },
+    {
+      "benchmarkId": "adder",
+      "caseId": "terms-1024",
+      "description": "One thousand twenty-four one-digit terms.",
+      "input": {
+        "bytes": 2047,
+        "codeUnits": 2047,
+        "sha256": "1de348e1b18d00c6ebfc74a51e1d2395a11bbbd1e55f64e539ce4daf843cb786"
+      },
+      "iterationsPerSample": 128,
+      "samples": [
+        {
+          "elapsedNs": 250723504
+        },
+        {
+          "elapsedNs": 195926358
+        },
+        {
+          "elapsedNs": 182178005
+        },
+        {
+          "elapsedNs": 167924899
+        },
+        {
+          "elapsedNs": 195698138
+        },
+        {
+          "elapsedNs": 180259143
+        },
+        {
+          "elapsedNs": 198727685
+        },
+        {
+          "elapsedNs": 262775661
+        },
+        {
+          "elapsedNs": 248965236
+        },
+        {
+          "elapsedNs": 242982145
+        },
+        {
+          "elapsedNs": 213734968
+        }
+      ],
+      "checksum": 1441792
+    },
+    {
+      "benchmarkId": "adder",
+      "caseId": "terms-2048",
+      "description": "Two thousand forty-eight one-digit terms.",
+      "input": {
+        "bytes": 4095,
+        "codeUnits": 4095,
+        "sha256": "63694f1a7945adff1acabfe47857fd437a4db73f7d85825be8d6176981d148d9"
+      },
+      "iterationsPerSample": 64,
+      "samples": [
+        {
+          "elapsedNs": 311269612
+        },
+        {
+          "elapsedNs": 271748356
+        },
+        {
+          "elapsedNs": 270425476
+        },
+        {
+          "elapsedNs": 183134086
+        },
+        {
+          "elapsedNs": 214964423
+        },
+        {
+          "elapsedNs": 201519612
+        },
+        {
+          "elapsedNs": 245769626
+        },
+        {
+          "elapsedNs": 176597529
+        },
+        {
+          "elapsedNs": 164960835
+        },
+        {
+          "elapsedNs": 163502316
+        },
+        {
+          "elapsedNs": 175180406
+        }
+      ],
+      "checksum": 1441792
+    },
+    {
+      "benchmarkId": "adder",
+      "caseId": "terms-4096",
+      "description": "Four thousand ninety-six one-digit terms.",
+      "input": {
+        "bytes": 8191,
+        "codeUnits": 8191,
+        "sha256": "8f007725257384c4d2bcfcc22f6c4ce2448ed1ba98b9c1c19ceb601284759cc7"
+      },
+      "iterationsPerSample": 32,
+      "samples": [
+        {
+          "elapsedNs": 182723429
+        },
+        {
+          "elapsedNs": 154393844
+        },
+        {
+          "elapsedNs": 157314371
+        },
+        {
+          "elapsedNs": 154377830
+        },
+        {
+          "elapsedNs": 153149415
+        },
+        {
+          "elapsedNs": 155421634
+        },
+        {
+          "elapsedNs": 152972293
+        },
+        {
+          "elapsedNs": 153784986
+        },
+        {
+          "elapsedNs": 158783441
+        },
+        {
+          "elapsedNs": 156717823
+        },
+        {
+          "elapsedNs": 153958676
+        }
+      ],
+      "checksum": 1441792
+    },
+    {
+      "benchmarkId": "adder",
+      "caseId": "terms-8192",
+      "description": "Eight thousand one hundred ninety-two one-digit terms.",
+      "input": {
+        "bytes": 16383,
+        "codeUnits": 16383,
+        "sha256": "a0e5c605958886ff43ffdf6db4fb6abb0713f0944111a2a1e0e1c128ca8bd204"
+      },
+      "iterationsPerSample": 16,
+      "samples": [
+        {
+          "elapsedNs": 195933795
+        },
+        {
+          "elapsedNs": 162340960
+        },
+        {
+          "elapsedNs": 164728889
+        },
+        {
+          "elapsedNs": 164538730
+        },
+        {
+          "elapsedNs": 162352048
+        },
+        {
+          "elapsedNs": 163944580
+        },
+        {
+          "elapsedNs": 159602885
+        },
+        {
+          "elapsedNs": 164693825
+        },
+        {
+          "elapsedNs": 158130712
+        },
+        {
+          "elapsedNs": 163179664
+        },
+        {
+          "elapsedNs": 163063142
+        }
+      ],
+      "checksum": 1441792
+    },
+    {
+      "benchmarkId": "adder",
+      "caseId": "terms-16384",
+      "description": "Sixteen thousand three hundred eighty-four one-digit terms.",
+      "input": {
+        "bytes": 32767,
+        "codeUnits": 32767,
+        "sha256": "795f6c8dc2e336e1c23ec659521c24b6486d29665375384a47c7a2767c781ee2"
+      },
+      "iterationsPerSample": 4,
+      "samples": [
+        {
+          "elapsedNs": 127857465
+        },
+        {
+          "elapsedNs": 81709321
+        },
+        {
+          "elapsedNs": 89707105
+        },
+        {
+          "elapsedNs": 81888673
+        },
+        {
+          "elapsedNs": 88573723
+        },
+        {
+          "elapsedNs": 78212070
+        },
+        {
+          "elapsedNs": 84864113
+        },
+        {
+          "elapsedNs": 89428288
+        },
+        {
+          "elapsedNs": 139472516
+        },
+        {
+          "elapsedNs": 125919370
+        },
+        {
+          "elapsedNs": 109243326
+        }
+      ],
+      "checksum": 720896
+    },
+    {
+      "benchmarkId": "palindrome",
+      "caseId": "chars-16",
+      "description": "Sixteen-character even palindrome.",
+      "input": {
+        "bytes": 16,
+        "codeUnits": 16,
+        "sha256": "79b7d7e507283611608710c2521a2eed17b17e69cd3a234b5d221e9a50b1913d"
+      },
+      "iterationsPerSample": 8192,
+      "samples": [
+        {
+          "elapsedNs": 140792237
+        },
+        {
+          "elapsedNs": 141391604
+        },
+        {
+          "elapsedNs": 167674966
+        },
+        {
+          "elapsedNs": 114584194
+        },
+        {
+          "elapsedNs": 107829144
+        },
+        {
+          "elapsedNs": 109277599
+        },
+        {
+          "elapsedNs": 119159703
+        },
+        {
+          "elapsedNs": 110725321
+        },
+        {
+          "elapsedNs": 119917525
+        },
+        {
+          "elapsedNs": 154398177
+        },
+        {
+          "elapsedNs": 167187432
+        }
+      ],
+      "checksum": 90112
+    },
+    {
+      "benchmarkId": "palindrome",
+      "caseId": "chars-128",
+      "description": "One hundred twenty-eight-character even palindrome.",
+      "input": {
+        "bytes": 128,
+        "codeUnits": 128,
+        "sha256": "e88e0f118691787bd28fea8cd62950ca6a566e6a326c4273096395aceafbcd63"
+      },
+      "iterationsPerSample": 1024,
+      "samples": [
+        {
+          "elapsedNs": 174508546
+        },
+        {
+          "elapsedNs": 124900823
+        },
+        {
+          "elapsedNs": 126429594
+        },
+        {
+          "elapsedNs": 133817685
+        },
+        {
+          "elapsedNs": 129895998
+        },
+        {
+          "elapsedNs": 126720937
+        },
+        {
+          "elapsedNs": 107624287
+        },
+        {
+          "elapsedNs": 123636813
+        },
+        {
+          "elapsedNs": 120489297
+        },
+        {
+          "elapsedNs": 131400463
+        },
+        {
+          "elapsedNs": 109964535
+        }
+      ],
+      "checksum": 11264
+    },
+    {
+      "benchmarkId": "palindrome",
+      "caseId": "chars-1024",
+      "description": "One thousand twenty-four-character even palindrome.",
+      "input": {
+        "bytes": 1024,
+        "codeUnits": 1024,
+        "sha256": "45bb734e62cea8b966efdec7779d7b163537adca590c2583f5b2637bbb15fec5"
+      },
+      "iterationsPerSample": 128,
+      "samples": [
+        {
+          "elapsedNs": 128444607
+        },
+        {
+          "elapsedNs": 81612131
+        },
+        {
+          "elapsedNs": 81481427
+        },
+        {
+          "elapsedNs": 83205786
+        },
+        {
+          "elapsedNs": 80718123
+        },
+        {
+          "elapsedNs": 80342449
+        },
+        {
+          "elapsedNs": 81530492
+        },
+        {
+          "elapsedNs": 83490605
+        },
+        {
+          "elapsedNs": 80723497
+        },
+        {
+          "elapsedNs": 120814681
+        },
+        {
+          "elapsedNs": 88060515
+        }
+      ],
+      "checksum": 1408
+    },
+    {
+      "benchmarkId": "palindrome",
+      "caseId": "chars-2048",
+      "description": "Two thousand forty-eight-character even palindrome.",
+      "input": {
+        "bytes": 2048,
+        "codeUnits": 2048,
+        "sha256": "e780a6ff5de9f3a835d37484789914d05abf84a385e6d1b6422ca865e404eee8"
+      },
+      "iterationsPerSample": 128,
+      "samples": [
+        {
+          "elapsedNs": 232636790
+        },
+        {
+          "elapsedNs": 257908315
+        },
+        {
+          "elapsedNs": 266186879
+        },
+        {
+          "elapsedNs": 246467178
+        },
+        {
+          "elapsedNs": 240787363
+        },
+        {
+          "elapsedNs": 250847492
+        },
+        {
+          "elapsedNs": 278382682
+        },
+        {
+          "elapsedNs": 283159678
+        },
+        {
+          "elapsedNs": 229351732
+        },
+        {
+          "elapsedNs": 234564014
+        },
+        {
+          "elapsedNs": 267432532
+        }
+      ],
+      "checksum": 1408
+    },
+    {
+      "benchmarkId": "palindrome",
+      "caseId": "chars-4096",
+      "description": "Four thousand ninety-six-character even palindrome.",
+      "input": {
+        "bytes": 4096,
+        "codeUnits": 4096,
+        "sha256": "a6e506b1c9312bc87b7d6030859b7f4e3c6cd7ccf16f8791d00ab95192623424"
+      },
+      "iterationsPerSample": 32,
+      "samples": [
+        {
+          "elapsedNs": 183741315
+        },
+        {
+          "elapsedNs": 110112710
+        },
+        {
+          "elapsedNs": 103695276
+        },
+        {
+          "elapsedNs": 127733525
+        },
+        {
+          "elapsedNs": 112583736
+        },
+        {
+          "elapsedNs": 132112109
+        },
+        {
+          "elapsedNs": 107439131
+        },
+        {
+          "elapsedNs": 97017387
+        },
+        {
+          "elapsedNs": 94013235
+        },
+        {
+          "elapsedNs": 79515802
+        },
+        {
+          "elapsedNs": 101898552
+        }
+      ],
+      "checksum": 352
+    },
+    {
+      "benchmarkId": "palindrome",
+      "caseId": "chars-8192",
+      "description": "Eight thousand one hundred ninety-two-character even palindrome.",
+      "input": {
+        "bytes": 8192,
+        "codeUnits": 8192,
+        "sha256": "a8a7fa958e95cc850d0541cc478d41107030ba8e97b6d52ab154057307b8ddc6"
+      },
+      "iterationsPerSample": 16,
+      "samples": [
+        {
+          "elapsedNs": 183547546
+        },
+        {
+          "elapsedNs": 147299837
+        },
+        {
+          "elapsedNs": 146310587
+        },
+        {
+          "elapsedNs": 151693054
+        },
+        {
+          "elapsedNs": 141982901
+        },
+        {
+          "elapsedNs": 150303619
+        },
+        {
+          "elapsedNs": 150567195
+        },
+        {
+          "elapsedNs": 149552897
+        },
+        {
+          "elapsedNs": 120620061
+        },
+        {
+          "elapsedNs": 156996612
+        },
+        {
+          "elapsedNs": 152266699
+        }
+      ],
+      "checksum": 176
+    },
+    {
+      "benchmarkId": "palindrome",
+      "caseId": "chars-16384",
+      "description": "Sixteen thousand three hundred eighty-four-character even palindrome.",
+      "input": {
+        "bytes": 16384,
+        "codeUnits": 16384,
+        "sha256": "afc86c13985da05d8b3e68f80852a56dd6495ba36ac8afe268233a8b96f79a5a"
+      },
+      "iterationsPerSample": 8,
+      "samples": [
+        {
+          "elapsedNs": 202074239
+        },
+        {
+          "elapsedNs": 155556020
+        },
+        {
+          "elapsedNs": 147792471
+        },
+        {
+          "elapsedNs": 128979469
+        },
+        {
+          "elapsedNs": 100362300
+        },
+        {
+          "elapsedNs": 87005382
+        },
+        {
+          "elapsedNs": 83067042
+        },
+        {
+          "elapsedNs": 83814156
+        },
+        {
+          "elapsedNs": 82456173
+        },
+        {
+          "elapsedNs": 85224097
+        },
+        {
+          "elapsedNs": 100160959
+        }
+      ],
+      "checksum": 88
+    },
+    {
+      "benchmarkId": "palindrome",
+      "caseId": "chars-32768",
+      "description": "Thirty-two thousand seven hundred sixty-eight-character even palindrome.",
+      "input": {
+        "bytes": 32768,
+        "codeUnits": 32768,
+        "sha256": "ea6040375617e268aed6ca19d1b5af61ad8774118f2ddfdf2a6184b2cef2b95c"
+      },
+      "iterationsPerSample": 8,
+      "samples": [
+        {
+          "elapsedNs": 228988011
+        },
+        {
+          "elapsedNs": 175549078
+        },
+        {
+          "elapsedNs": 163628532
+        },
+        {
+          "elapsedNs": 165019688
+        },
+        {
+          "elapsedNs": 166377040
+        },
+        {
+          "elapsedNs": 167530178
+        },
+        {
+          "elapsedNs": 169269373
+        },
+        {
+          "elapsedNs": 160491504
+        },
+        {
+          "elapsedNs": 163939966
+        },
+        {
+          "elapsedNs": 160810851
+        },
+        {
+          "elapsedNs": 158700473
+        }
+      ],
+      "checksum": 88
+    }
+  ]
+}
